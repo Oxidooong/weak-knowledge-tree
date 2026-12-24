@@ -1,0 +1,35 @@
+{
+  "experiment_a": {
+    "第一版（每点 2 个关键词）": {
+      "total": 40,
+      "matched": 26,
+      "unmatched": 14,
+      "right": 24,
+      "accuracy": 0.6
+    },
+    "补充后（每点 3~4 个关键词）": {
+      "total": 40,
+      "matched": 40,
+      "unmatched": 0,
+      "right": 40,
+      "accuracy": 1.0
+    }
+  },
+  "experiment_b": {
+    "2": {
+      "red": 12,
+      "orange": 9,
+      "green": 6
+    },
+    "3": {
+      "red": 5,
+      "orange": 16,
+      "green": 6
+    },
+    "4": {
+      "red": 2,
+      "orange": 19,
+      "green": 6
+    }
+  }
+}

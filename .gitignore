@@ -1,0 +1,6 @@
+site/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store

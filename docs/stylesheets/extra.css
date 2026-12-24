@@ -1,0 +1,116 @@
+/* 错题薄弱知识树 · 站点补充样式（不依赖任何第三方库，可离线打开） */
+
+:root {
+  --wkt-red: #e5484d;
+  --wkt-red-bg: #fdecec;
+  --wkt-orange: #f59e0b;
+  --wkt-orange-bg: #fff5e0;
+  --wkt-green: #2e9e5b;
+  --wkt-green-bg: #e8f6ec;
+  --wkt-line: rgba(127, 127, 127, .28);
+  --wkt-panel: rgba(127, 127, 127, .06);
+}
+
+[data-md-color-scheme="slate"] {
+  --wkt-red: #ff6b6b;
+  --wkt-red-bg: rgba(229, 72, 77, .16);
+  --wkt-orange: #fbbf24;
+  --wkt-orange-bg: rgba(245, 158, 11, .16);
+  --wkt-green: #5fd08a;
+  --wkt-green-bg: rgba(46, 158, 91, .18);
+  --wkt-panel: rgba(255, 255, 255, .05);
+}
+
+/* ---------- 首页卡片 ---------- */
+.wkt-cards { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+.wkt-card {
+  flex: 1 1 220px; border: 1px solid var(--wkt-line);
+  border-radius: 10px; padding: 14px 16px; background: var(--wkt-panel);
+}
+.wkt-card strong { display: block; font-size: 1.05rem; margin-bottom: 6px; }
+.wkt-card p { margin: 0; font-size: .92rem; }
+
+/* ---------- 在线体验 ---------- */
+.wkt-app { margin: 16px 0 28px; }
+.wkt-toolbar {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  padding: 12px; border: 1px solid var(--wkt-line);
+  border-radius: 10px 10px 0 0; background: var(--wkt-panel);
+}
+.wkt-toolbar label { font-size: .9rem; display: inline-flex; gap: 5px; align-items: center; }
+.wkt-btn {
+  cursor: pointer; border: 1px solid var(--wkt-line); border-radius: 6px;
+  padding: 6px 12px; font-size: .88rem; background: transparent; color: inherit;
+}
+.wkt-btn:hover { border-color: var(--md-primary-fg-color, #4f46e5); }
+.wkt-btn-primary {
+  background: var(--md-primary-fg-color, #4f46e5); color: #fff;
+  border-color: var(--md-primary-fg-color, #4f46e5);
+}
+.wkt-textarea {
+  width: 100%; box-sizing: border-box; min-height: 150px;
+  border: 1px solid var(--wkt-line); border-top: 0;
+  border-radius: 0 0 10px 10px; padding: 12px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .88rem;
+  background: transparent; color: inherit; resize: vertical;
+}
+.wkt-stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+.wkt-stat {
+  border: 1px solid var(--wkt-line); border-radius: 8px;
+  padding: 8px 14px; min-width: 96px; background: var(--wkt-panel);
+}
+.wkt-stat b { display: block; font-size: 1.35rem; line-height: 1.3; }
+.wkt-stat span { font-size: .82rem; opacity: .75; }
+
+.wkt-legend { font-size: .88rem; margin: 10px 0 14px; display: flex; gap: 14px; flex-wrap: wrap; }
+.wkt-legend i {
+  display: inline-block; width: 11px; height: 11px;
+  border-radius: 3px; margin-right: 5px; vertical-align: middle;
+}
+
+/* ---------- 薄弱知识树 ---------- */
+.wkt-tree, .wkt-tree ul { list-style: none; margin: 0; padding-left: 20px; }
+.wkt-tree { padding-left: 0; }
+.wkt-tree li { position: relative; margin: 6px 0; }
+.wkt-tree ul > li::before {
+  content: ""; position: absolute; left: -12px; top: 15px;
+  width: 10px; border-top: 1px solid var(--wkt-line);
+}
+.wkt-tree ul { border-left: 1px solid var(--wkt-line); margin-left: 8px; }
+.wkt-chapter {
+  font-weight: 700; font-size: 1rem; padding: 8px 12px;
+  border: 1px solid var(--wkt-line); border-radius: 8px;
+  background: var(--wkt-panel); display: inline-block;
+}
+.wkt-node {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 10px; border-radius: 6px; font-size: .92rem;
+  border: 1px solid transparent;
+}
+.wkt-node small { opacity: .7; }
+.wkt-tag {
+  font-size: .75rem; padding: 1px 7px; border-radius: 10px;
+  border: 1px solid currentColor; white-space: nowrap;
+}
+.wkt-red    { background: var(--wkt-red-bg);    color: var(--wkt-red); }
+.wkt-orange { background: var(--wkt-orange-bg); color: var(--wkt-orange); }
+.wkt-green  { background: var(--wkt-green-bg);  color: var(--wkt-green); }
+.wkt-count  { font-variant-numeric: tabular-nums; font-weight: 700; }
+
+.wkt-note {
+  border-left: 3px solid var(--md-primary-fg-color, #4f46e5);
+  padding: 8px 12px; margin: 12px 0; font-size: .9rem;
+  background: var(--wkt-panel);
+}
+.wkt-unmatched { font-size: .88rem; margin-top: 12px; }
+.wkt-unmatched li { margin: 3px 0; }
+
+/* 步骤序号 */
+.wkt-steps { counter-reset: wktstep; list-style: none; padding-left: 0; }
+.wkt-steps > li { counter-increment: wktstep; position: relative; padding-left: 38px; margin: 14px 0; }
+.wkt-steps > li::before {
+  content: counter(wktstep); position: absolute; left: 0; top: 0;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--md-primary-fg-color, #4f46e5); color: #fff;
+  text-align: center; line-height: 26px; font-size: .85rem; font-weight: 700;
+}
