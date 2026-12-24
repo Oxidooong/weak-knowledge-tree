@@ -6,7 +6,7 @@
 site_name = "错题薄弱知识树 · 项目介绍"
 site_description = "基于关键词匹配的错题薄弱知识点统计与知识树生成研究"
 site_author = "参赛学生"
-site_url = "https://example.com/weak-knowledge-tree/"
+site_url = "https://Oxidooong.github.io/weak-knowledge-tree/"
 use_directory_urls = false
 copyright = "Copyright &copy; 2026 青少年科技创新大赛参赛作品示例"
 
